@@ -1,0 +1,67 @@
+### model
+model_name_or_path: Qwen/Qwen2.5-VL-7B-Instruct
+image_max_pixels: 131072  # 降低图像分辨率，减少显存占用
+video_max_pixels: 8192    # 降低视频分辨率
+trust_remote_code: true
+
+### method
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 4              # 降低LoRA rank，减少参数量
+lora_target: all
+lora_alpha: 8             # 降低alpha值
+
+# 选择性微调配置 - 根据需要选择其中一个
+# 选项1: 只微调LLM部分（推荐，显存占用最小）
+freeze_vision_tower: true
+freeze_multi_modal_projector: true
+enable_vision_lora: false
+enable_adapter_lora: false
+
+# 选项2: 只微调Vision部分
+# freeze_vision_tower: false
+# freeze_multi_modal_projector: true
+# enable_vision_lora: true
+# enable_adapter_lora: false
+
+# 选项3: 只微调Adapter部分
+# freeze_vision_tower: true
+# freeze_multi_modal_projector: false
+# enable_vision_lora: false
+# enable_adapter_lora: true
+
+### dataset
+dataset: mllm_demo,identity,alpaca_en_demo
+template: qwen2_vl
+cutoff_len: 1024          # 减少序列长度，节省显存
+max_samples: 500          # 减少样本数量
+overwrite_cache: true
+preprocessing_num_workers: 4
+dataloader_num_workers: 2
+
+### output
+output_dir: saves/qwen2_5vl-7b/lora/autodl_single
+logging_steps: 10
+save_steps: 200
+plot_loss: true
+overwrite_output_dir: true
+save_only_model: false
+report_to: none
+
+### train
+per_device_train_batch_size: 1    # 最小batch size
+gradient_accumulation_steps: 16   # 增加梯度累积步数来模拟大batch
+learning_rate: 2.0e-4             # 适当提高学习率
+num_train_epochs: 3.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+ddp_timeout: 180000000
+resume_from_checkpoint: null
+max_grad_norm: 1.0
+adam_beta1: 0.9
+adam_beta2: 0.999
+adam_epsilon: 1e-8
+weight_decay: 0.01
+

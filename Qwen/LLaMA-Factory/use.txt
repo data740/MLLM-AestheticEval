@@ -1,0 +1,9 @@
+在LLaMA-Factory目录
+
+llamafactory-cli webui
+src/llamafactory/cli.py run_web_ui()函数
+src/webui.py
+src/llamafactory/webui/interface.py:38-70
+
+选择模型
+src/llamafactory/webui/components/top.py:53-55

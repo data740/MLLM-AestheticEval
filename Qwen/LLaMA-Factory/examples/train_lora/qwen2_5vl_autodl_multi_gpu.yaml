@@ -1,0 +1,52 @@
+### model
+model_name_or_path: Qwen/Qwen2.5-VL-7B-Instruct
+image_max_pixels: 262144  # 多卡可以使用更高分辨率
+video_max_pixels: 16384
+trust_remote_code: true
+
+### method
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 16             # 多卡可以使用更高的rank
+lora_target: all
+lora_alpha: 32
+
+# 选择性微调配置 - 根据需要选择
+freeze_vision_tower: true
+freeze_multi_modal_projector: true
+enable_vision_lora: false
+enable_adapter_lora: false
+
+### dataset
+dataset: mllm_demo,identity,alpaca_en_demo
+template: qwen2_vl
+cutoff_len: 2048
+max_samples: 1000
+overwrite_cache: true
+preprocessing_num_workers: 16
+dataloader_num_workers: 8
+
+### output
+output_dir: saves/qwen2_5vl-7b/lora/autodl_multi
+logging_steps: 10
+save_steps: 500
+plot_loss: true
+overwrite_output_dir: true
+save_only_model: false
+report_to: none
+
+### train
+per_device_train_batch_size: 2     # 多卡可以使用更大的batch size
+gradient_accumulation_steps: 4     # 减少梯度累积步数
+learning_rate: 1.0e-4
+num_train_epochs: 3.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+ddp_timeout: 180000000
+resume_from_checkpoint: null
+
+# 多卡训练配置
+deepspeed: examples/deepspeed/ds_z2_config.json  # 使用DeepSpeed ZeRO-2
+

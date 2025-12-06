@@ -1,0 +1,442 @@
+[
+    {
+        "messages": [
+            {
+                "content": "<image>请对图像的整体评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.9453",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的整体美感评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.7500",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的构图评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.9000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的色彩评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.5000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的创意评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "2.1000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的情感表达评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.8000",
+                "role": "assistant"
+            }
+        ],
+        "images": [
+            "dataset/dataset/test/images/1_267071_aug62.jpg"
+        ]
+    },
+    {
+        "messages": [
+            {
+                "content": "<image>请对图像的整体评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.9844",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的整体美感评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.8500",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的构图评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.8000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的色彩评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.9000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的创意评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "2.2000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的情感表达评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.8000",
+                "role": "assistant"
+            }
+        ],
+        "images": [
+            "dataset/dataset/test/images/1_16988_aug19.jpg"
+        ]
+    },
+    {
+        "messages": [
+            {
+                "content": "<image>请对图像的整体评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.8438",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的整体美感评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.7500",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的构图评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.8000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的色彩评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.5000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的创意评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.9000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的情感表达评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.7500",
+                "role": "assistant"
+            }
+        ],
+        "images": [
+            "dataset/dataset/test/images/1_93105_aug77.jpg"
+        ]
+    },
+    {
+        "messages": [
+            {
+                "content": "<image>请对图像的整体评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.9688",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的整体美感评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.8000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的构图评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.9000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的色彩评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.5000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的创意评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "2.0000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的情感表达评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "2.0000",
+                "role": "assistant"
+            }
+        ],
+        "images": [
+            "dataset/dataset/test/images/1_831802_aug32.jpg"
+        ]
+    },
+    {
+        "messages": [
+            {
+                "content": "<image>请对图像的整体评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.7500",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的整体美感评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.6000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的构图评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.6000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的色彩评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.3000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的创意评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.8000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的情感表达评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.5000",
+                "role": "assistant"
+            }
+        ],
+        "images": [
+            "dataset/dataset/test/images/1_2241_aug90.jpg"
+        ]
+    },
+    {
+        "messages": [
+            {
+                "content": "<image>请对图像的整体评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.5156",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的整体美感评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.5000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的构图评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.3750",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的色彩评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.2500",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的创意评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.7500",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的情感表达评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.5000",
+                "role": "assistant"
+            }
+        ],
+        "images": [
+            "dataset/dataset/test/images/1_489182_aug10.jpg"
+        ]
+    },
+    {
+        "messages": [
+            {
+                "content": "<image>请对图像的整体评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.8125",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的整体美感评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.7000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的构图评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.9000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的色彩评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.6000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的创意评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "2.0000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的情感表达评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.9000",
+                "role": "assistant"
+            }
+        ],
+        "images": [
+            "dataset/dataset/test/images/1_267071_aug79.jpg"
+        ]
+    },
+    {
+        "messages": [
+            {
+                "content": "<image>请对图像的整体评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.7188",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的整体美感评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.6000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的构图评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.8000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的色彩评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.5000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的创意评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.7000",
+                "role": "assistant"
+            },
+            {
+                "content": "请对图像的情感表达评分（1~9分）",
+                "role": "user"
+            },
+            {
+                "content": "1.9000",
+                "role": "assistant"
+            }
+        ],
+        "images": [
+            "dataset/dataset/test/images/1_447061_aug94.jpg"
+        ]
+    }
+]

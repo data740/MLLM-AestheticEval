@@ -1,0 +1,7 @@
+Method,Score_Pair,Correlation_Coefficient_r,P_Value,Valid_Pairs,Note
+Full_Label_(6_dialogs),Overall_vs_Color,0.7375,0.0,5000,Success
+Full_Label_(6_dialogs),Creativity_vs_Emotional,0.8579,0.0,5000,Success
+One_Dialog_Label,Overall_vs_Color,0.9676,0.0,5000,Success
+One_Dialog_Label,Creativity_vs_Emotional,0.9409,0.0,5000,Success
+Overall_Score_Only,Overall_vs_Color,0.8447,0.0,5000,Success
+Overall_Score_Only,Creativity_vs_Emotional,0.8734,0.0,5000,Success

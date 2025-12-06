@@ -1,0 +1,55 @@
+### model
+model_name_or_path: Qwen/Qwen2.5-VL-7B-Instruct
+image_max_pixels: 131072  # 降低图像分辨率
+video_max_pixels: 8192    # 降低视频分辨率
+trust_remote_code: true
+
+# 量化配置 - 使用4bit量化大幅节省显存
+quantization_bit: 4
+quantization_method: bnb
+double_quantization: true
+compute_dtype: bf16
+
+### method
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 8              # 量化后可以使用更高的rank
+lora_target: all
+lora_alpha: 16
+
+# 选择性微调配置
+freeze_vision_tower: true
+freeze_multi_modal_projector: true
+enable_vision_lora: false
+enable_adapter_lora: false
+
+### dataset
+dataset: mllm_demo,identity,alpaca_en_demo
+template: qwen2_vl
+cutoff_len: 2048          # 量化后可以使用更长的序列
+max_samples: 1000
+overwrite_cache: true
+preprocessing_num_workers: 8
+dataloader_num_workers: 4
+
+### output
+output_dir: saves/qwen2_5vl-7b/lora/autodl_quantized
+logging_steps: 10
+save_steps: 500
+plot_loss: true
+overwrite_output_dir: true
+save_only_model: false
+report_to: none
+
+### train
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-4
+num_train_epochs: 3.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+ddp_timeout: 180000000
+resume_from_checkpoint: null
+
